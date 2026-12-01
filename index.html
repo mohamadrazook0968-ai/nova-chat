@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
@@ -5,41 +6,179 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NOVA CHAT | نوفا تشات</title>
 <style>
-:root{--bg:#0b1020;--panel:#141d33;--panel2:#1b2945;--gold:#e7bd65;--muted:#aab6cc;--line:#2b3a59}
-*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(circle at top,#1b3156 0,#0b1020 48%);color:#f5f7fb;min-height:100vh}
-header{padding:22px 18px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1100px;margin:auto}
-.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border:2px solid var(--gold);border-radius:15px;display:grid;place-items:center;color:var(--gold);font-weight:bold;font-size:20px;box-shadow:0 0 22px #e7bd6533}
-h1{font-size:20px;margin:0}.sub{font-size:12px;color:var(--muted);margin-top:4px}
-.status{font-size:12px;color:#a7e5c1;background:#153b34;border:1px solid #276b59;padding:7px 11px;border-radius:20px}
-main{max-width:1100px;margin:28px auto;padding:0 18px}.hero{background:linear-gradient(135deg,#182b4a,#111a2e);border:1px solid var(--line);border-radius:24px;padding:28px;display:grid;grid-template-columns:1.3fr .7fr;gap:20px;align-items:center}
-.eyebrow{color:var(--gold);font-size:13px}.hero h2{font-size:32px;margin:12px 0}.hero p{color:var(--muted);line-height:1.9;margin:0}.orb{width:150px;height:150px;border-radius:50%;margin:auto;background:radial-gradient(circle at 35% 30%,#fff4c9,#e7bd65 17%,#80602a 48%,#172947 70%);box-shadow:0 0 55px #e7bd6544;display:grid;place-items:center;color:#111a2e;font-size:36px;font-weight:bold}
-.section-title{margin:30px 0 14px;font-size:19px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:19px}.card .ico{font-size:24px}.card h3{margin:12px 0 7px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}
-.notice{margin-top:22px;padding:15px 17px;border-radius:14px;background:#302719;border:1px solid #70572c;color:#f2d99f;font-size:13px;line-height:1.8}
-footer{text-align:center;color:#8290a8;font-size:12px;padding:30px 15px}
-@media(max-width:700px){.hero{grid-template-columns:1fr;text-align:center}.orb{width:110px;height:110px}.hero h2{font-size:25px}.grid{grid-template-columns:1fr}}
+:root{--bg:#0b1020;--panel:#141d33;--gold:#e7bd65;--muted:#aab6cc;--line:#2b3a59}
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial;background:radial-gradient(circle at top,#1b3156,#0b1020 65%);color:#f5f7fb;min-height:100vh}
+header{padding:20px;max-width:1000px;margin:auto;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+h1{font-size:21px;margin:0}
+.sub{font-size:12px;color:var(--muted);margin-top:5px}
+.logo{color:var(--gold);border:2px solid var(--gold);padding:10px 15px;border-radius:13px;font-size:22px}
+main{max-width:850px;margin:25px auto;padding:15px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px;margin-bottom:18px}
+h2{color:var(--gold);font-size:22px}
+p{color:var(--muted);line-height:1.8}
+input{width:100%;padding:14px;margin:8px 0;background:#0b1020;border:1px solid var(--line);border-radius:10px;color:white;font-size:15px}
+button{padding:13px 18px;border:0;border-radius:10px;background:var(--gold);color:#171717;font-weight:bold;font-size:15px;margin:7px 3px;cursor:pointer}
+button.secondary{background:#263653;color:white}
+#message{padding:12px;color:#f2d99f;line-height:1.8}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:#1b2945;border:1px solid var(--line);padding:18px;border-radius:14px}
+.card h3{margin:8px 0}
+.hidden{display:none}
+footer{text-align:center;color:#8290a8;padding:25px;font-size:12px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}header{gap:10px}}
 </style>
 </head>
 <body>
 <header>
- <div class="brand"><div class="logo">N</div><div><h1>NOVA CHAT</h1><div class="sub">نوفا تشات • مساحة تواصل عربية</div></div></div>
- <div class="status">نسخة تجريبية أولية</div>
+<div>
+<h1>NOVA CHAT</h1>
+<div class="sub">نوفا تشات • مساحة تواصل عربية</div>
+</div>
+<div class="logo">N</div>
 </header>
+
 <main>
- <section class="hero">
-  <div><div class="eyebrow">مرحباً بك في NOVA CHAT</div><h2>تواصل، شارك، وكن قريباً</h2><p>هذه واجهة أولية لمشروع نوفا تشات. تم إعدادها كبداية لعرض شكل البرنامج، وسيتم ربط الحسابات والغرف والرسائل والإدارة بقاعدة بيانات وخدمات فعلية في مراحل التطوير التالية.</p></div>
-  <div class="orb">N</div>
- </section>
- <h2 class="section-title">أقسام البرنامج</h2>
- <section class="grid">
-  <article class="card"><div class="ico">💬</div><h3>المحادثات</h3><p>قسم مخصص للمحادثات والتواصل بين المستخدمين.</p></article>
-  <article class="card"><div class="ico">🎙️</div><h3>الغرف الصوتية</h3><p>مساحة للغرف الصوتية والمشاركة مع الأصدقاء.</p></article>
-  <article class="card"><div class="ico">🎁</div><h3>الهدايا</h3><p>واجهة مبدئية لعرض الهدايا والدعم داخل البرنامج.</p></article>
-  <article class="card"><div class="ico">👥</div><h3>الأعضاء</h3><p>قسم لملفات المستخدمين ومعرّفاتهم.</p></article>
-  <article class="card"><div class="ico">🛡️</div><h3>الإدارة</h3><p>تصور أولي لأدوات الإدارة والمراجعة والموافقات.</p></article>
-  <article class="card"><div class="ico">💎</div><h3>المحفظة</h3><p>واجهة مبدئية للأرصدة والشحن والسحب، دون معاملات مالية فعلية.</p></article>
- </section>
- <div class="notice"><strong>ملاحظة مهمة:</strong> هذه صفحة عرض تجريبية فقط وليست تطبيق دردشة مكتملًا. تسجيل الدخول والرسائل والغرف والهدايا والمحفظة ولوحة الإدارة غير مفعّلة بعد.</div>
+<section class="panel">
+<h2>مرحباً بك في NOVA CHAT</h2>
+<p>أنشئ حسابك أو سجّل الدخول للبدء.</p>
+
+<div id="auth">
+<input id="email" type="email" placeholder="البريد الإلكتروني">
+<input id="password" type="password" placeholder="كلمة المرور">
+
+<button id="signup">إنشاء حساب جديد</button>
+<button id="login" class="secondary">تسجيل الدخول</button>
+</div>
+
+<div id="account" class="hidden">
+<p>تم تسجيل الدخول بهذا الحساب:</p>
+<strong id="userEmail"></strong>
+<br>
+<button id="logout" class="secondary">تسجيل الخروج</button>
+</div>
+
+<div id="message" role="status">جاهز للبدء.</div>
+</section>
+
+<section class="panel">
+<h2>أقسام البرنامج</h2>
+<div class="grid">
+<div class="card"><h3>💬 المحادثات</h3><p>التواصل بين المستخدمين.</p></div>
+<div class="card"><h3>🎙️ الغرف الصوتية</h3><p>الغرف والمشاركة مع الأصدقاء.</p></div>
+<div class="card"><h3>🎁 الهدايا</h3><p>قسم الهدايا والدعم.</p></div>
+<div class="card"><h3>👥 الأعضاء</h3><p>ملفات المستخدمين.</p></div>
+<div class="card"><h3>🛡️ الإدارة</h3><p>أدوات الإدارة والمراجعة.</p></div>
+<div class="card"><h3>💎 المحفظة</h3><p>واجهة الأرصدة.</p></div>
+</div>
+</section>
 </main>
-<footer>© NOVA CHAT — النسخة الأولية</footer>
+
+<footer>© NOVA CHAT</footer>
+
+<script type="module">
+import { createClient } from
+'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+
+const SUPABASE_URL = 'https://nfnkkyxwdepgjcejwmgq.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_rm6mYKMU9r2ok-rQHPs9kQ_awxV4qlk';
+
+const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+
+const emailInput = document.getElementById('email');
+const passwordInput = document.getElementById('password');
+const message = document.getElementById('message');
+const authBox = document.getElementById('auth');
+const accountBox = document.getElementById('account');
+
+function showMessage(text) {
+  message.textContent = text;
+}
+
+function showAccount(user) {
+  if (user) {
+    authBox.classList.add('hidden');
+    accountBox.classList.remove('hidden');
+    document.getElementById('userEmail').textContent = user.email;
+  } else {
+    authBox.classList.remove('hidden');
+    accountBox.classList.add('hidden');
+  }
+}
+
+document.getElementById('signup').addEventListener('click', async () => {
+  const email = emailInput.value.trim();
+  const password = passwordInput.value;
+
+  if (!email || !password) {
+    showMessage('اكتب البريد الإلكتروني وكلمة المرور أولاً.');
+    return;
+  }
+
+  if (password.length < 8) {
+    showMessage('كلمة المرور يجب أن تكون 8 أحرف على الأقل.');
+    return;
+  }
+
+  showMessage('جارٍ إنشاء الحساب...');
+
+  const { data, error } = await supabase.auth.signUp({
+    email,
+    password
+  });
+
+  if (error) {
+    showMessage('تعذر إنشاء الحساب: ' + error.message);
+    return;
+  }
+
+  if (data.session) {
+    showAccount(data.user);
+    showMessage('تم إنشاء الحساب وتسجيل الدخول بنجاح.');
+  } else {
+    showMessage('تم إنشاء الحساب. تحقق من بريدك الإلكتروني لتأكيد التسجيل، إذا طُلب منك ذلك.');
+  }
+});
+
+document.getElementById('login').addEventListener('click', async () => {
+  const email = emailInput.value.trim();
+  const password = passwordInput.value;
+
+  if (!email || !password) {
+    showMessage('اكتب البريد الإلكتروني وكلمة المرور أولاً.');
+    return;
+  }
+
+  showMessage('جارٍ تسجيل الدخول...');
+
+  const { data, error } = await supabase.auth.signInWithPassword({
+    email,
+    password
+  });
+
+  if (error) {
+    showMessage('تعذر تسجيل الدخول: ' + error.message);
+    return;
+  }
+
+  showAccount(data.user);
+  showMessage('تم تسجيل الدخول بنجاح.');
+});
+
+document.getElementById('logout').addEventListener('click', async () => {
+  const { error } = await supabase.auth.signOut();
+
+  if (error) {
+    showMessage('تعذر تسجيل الخروج: ' + error.message);
+    return;
+  }
+
+  showAccount(null);
+  showMessage('تم تسجيل الخروج.');
+});
+
+const { data: { session } } = await supabase.auth.getSession();
+showAccount(session?.user ?? null);
+</script>
 </body>
 </html>
